@@ -1,4 +1,4 @@
-# 3 · Case study 1 — <!-- Điền tên case -->
+# 3 · Case study 1 — Đại học Vanderbilt vô hiệu hóa công cụ Turnitin AI Detector
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -6,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | Đại học Vanderbilt (Vanderbilt University) · công cụ phát hiện văn bản AI **Turnitin AI Writing Detection** (tích hợp trên hệ thống quản lý học tập Brightspace) |
+| 2. Thời gian, địa điểm / bối cảnh | Công cụ Turnitin AI Detection ra mắt tháng 4/2023; Đại học Vanderbilt công bố quyết định vô hiệu hóa ngày 16/08/2023 · Mỹ · bối cảnh đánh giá bài viết của sinh viên đại học nộp trực tuyến qua Brightspace |
+| 3. AI được dùng để làm gì | Quét bài viết do sinh viên nộp để ước tính tỷ lệ nội dung có khả năng do AI tạo sinh viết, nhằm hỗ trợ giảng viên phát hiện gian lận học thuật |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | **Sự kiện đã xảy ra** (quyết định tắt công cụ) kèm phân tích **nguy cơ**: sau khi Turnitin kích hoạt tính năng phát hiện AI với thời gian thông báo ngắn và không công bố minh bạch cơ chế hoạt động, Đại học Vanderbilt đánh giá nguy cơ gắn cờ nhầm sinh viên tự viết bài là quá lớn ở quy mô toàn trường nên chính thức vô hiệu hóa công cụ vào ngày 16/08/2023; trường cũng nêu lo ngại về rủi ro kết tội oan và thiên lệch đối với người viết không dùng tiếng Anh bản ngữ |
+| 5. Số liệu có nguồn | `1%` tỷ lệ báo sai (false positive rate) mà Turnitin công bố khi ra mắt công cụ phát hiện AI [1] <br> `75.000` bài viết sinh viên Đại học Vanderbilt nộp lên Turnitin trong năm 2022 [1] <br> Khoảng `750` bài viết của sinh viên (ước tính khi áp dụng mức 1% lên 75.000 bài nộp năm 2022) có thể bị gắn nhãn sai là có một phần hoặc toàn bộ nội dung do AI viết nếu công cụ này hoạt động trong năm 2022 [1] |
+| 6. Nguồn | [1] Guidance on AI Detection and Why We're Disabling Turnitin's AI Detector · Vanderbilt University (Brightspace Support) · 16/08/2023 · https://www.vanderbilt.edu/brightspace/2023/08/16/guidance-on-ai-detection-and-why-were-disabling-turnitins-ai-detector/ |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận** (theo thông báo chính thức của Đại học Vanderbilt [1]): Turnitin phát hành tính năng AI detection tháng 4/2023 với tỷ lệ báo sai công bố là 1%; năm 2022 Vanderbilt nộp 75.000 bài lên Turnitin, tương đương ước tính khoảng 750 bài có thể bị gắn nhãn sai nếu công cụ được bật; trường quyết định tắt công cụ ngày 16/08/2023 do lo ngại độ tin cậy, thiếu minh bạch từ nhà cung cấp và rủi ro cáo buộc sai. <br> **Nhận định của tôi:** Một tỷ lệ lỗi nghe có vẻ nhỏ (1%) khi áp lên quy mô toàn trường đại học vẫn tạo ra hàng trăm ca nghi oan mỗi năm; nếu giảng viên coi điểm phần trăm AI là bằng chứng chắc chắn thay vì tín hiệu tham khảo, gánh nặng chứng minh vô tội sẽ dồn sang sinh viên. Đây là suy luận của tôi từ bối cảnh quản trị học thuật, nguồn không mô tả quy trình kỷ luật riêng của từng giảng viên. <br> **Chưa có bằng chứng:** Số sinh viên Vanderbilt thực tế đã bị gắn cờ nhầm hoặc bị xử lý kỷ luật trong giai đoạn công cụ còn bật (tháng 4–8/2023); tỷ lệ báo sai thực tế của Turnitin giữa nhóm sinh viên quốc tế và sinh viên bản ngữ tại Vanderbilt; và kiến trúc mô hình nội bộ của Turnitin (do nguồn [1] cho biết nhà cung cấp không giải thích minh bạch cách công cụ phân biệt văn bản người và AI). |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Bài viết của sinh viên được Turnitin AI Detector tự động quét và gắn điểm phần trăm "do AI viết" ngay sau khi nộp lên Brightspace, **trước khi** giảng viên đọc bài hoặc đưa ra nghi ngờ gian lận học thuật |
+| 2. Stakeholder bị ảnh hưởng | Sinh viên (không trực tiếp chọn hay vận hành công cụ nhưng là đối tượng chịu đánh giá); phụ huynh / gia đình sinh viên (người không dùng sản phẩm); giảng viên bộ môn; Đại học Vanderbilt (bộ phận khảo thí và quản trị học thuật) |
+| 3. Failure mode | **Tin AI quá mức (Over reliance)** và **Thiên lệch (Bias / fairness)** — có căn cứ từ [1]: nguồn nêu rõ rủi ro giảng viên dựa vào kết quả của công cụ thiếu minh bạch để đưa ra cáo buộc gian lận sai (false accusations) với mức false positive 1% trên quy mô lớn, đồng thời viện dẫn lo ngại công cụ phát hiện AI thiên lệch với người viết không dùng tiếng Anh bản ngữ |
+| 4. Layer bắt đầu lỗi | Chưa đủ dữ liệu. Giả thuyết: bắt đầu ở **Model** (mô hình phân loại văn bản có tỷ lệ báo sai 1% theo công bố, chưa đủ tin cậy để làm căn cứ kỷ luật) kết hợp với **Giao diện (UX)** và **Safety system** (công cụ thiếu minh bạch về cách tính và được bật với thời gian thông báo ngắn [1], dễ khiến giảng viên hiểu nhầm điểm số là bằng chứng chắc chắn mà thiếu cơ chế kiểm chứng bắt buộc) |
+| 5. Harm xảy ra là gì? | **Sinh viên:** có nguy cơ bị gắn nhãn oan là gian lận bằng AI, chịu áp lực tâm lý, bị điều tra kỷ luật học thuật, mất điểm hoặc ảnh hưởng hồ sơ học tập (nguy cơ; nguồn [1] nêu ước tính khoảng 750 bài/năm nhưng không xác nhận ca kỷ luật thực tế cụ thể). **Phụ huynh / gia đình:** có nguy cơ chịu căng thẳng tâm lý và tốn công sức khiếu nại khi con bị nghi oan (nguy cơ). **Giảng viên:** đã phát sinh lo ngại và gánh nặng đánh giá độ tin cậy của công cụ [1], đồng thời có nguy cơ xử lý bất công với sinh viên nếu tin vào cờ báo sai (nguy cơ). **Đại học Vanderbilt:** đã phải ngừng sử dụng tính năng tích hợp ngày 16/08/2023 [1] và có nguy cơ gặp tranh chấp học thuật, suy giảm uy tín nếu tiếp tục vận hành (nguy cơ) |
+| 6. Harm lens | Dignity loss (tổn hại phẩm giá, danh dự học thuật khi bị nghi oan gian lận) · Opportunity loss (nguy cơ mất điểm, học bổng hoặc ảnh hưởng tiến độ học tập) |
+| 7. Severity | **Cao** — nguồn [1] nhấn mạnh rủi ro sinh viên bị gắn nhãn sai và đối mặt cáo buộc gian lận học thuật (false accusations), tác động trực tiếp đến quyền lợi và danh dự học tập nên nhà trường phải tắt công cụ |
+| 8. Scale | **Khoảng 750 bài viết sinh viên/năm (ước tính trên quy mô 75.000 bài nộp năm 2022 tại Đại học Vanderbilt)** — theo phép tính của nguồn [1] khi áp mức 1% false positive vào tổng bài nộp của trường (đây là quy mô nguy cơ ước tính tại một trường, không phải số ca kỷ luật đã xác nhận) |
+| 9. Probability | **1% trên mỗi bài nộp** — là tỷ lệ báo sai (false positive rate) do Turnitin công bố và được nguồn [1] dùng làm căn cứ đánh giá xác suất một bài do sinh viên tự viết bị gắn nhãn nhầm là AI |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá |
+| 11. Vì sao? | **Severity** chấm Cao vì nguồn [1] nêu rõ nguy cơ cáo buộc gian lận oan đối với sinh viên (chạm trực tiếp đến điểm số và danh dự học thuật). **Scale** và **Probability** dẫn trực tiếp số liệu trong [1] (75.000 bài nộp năm 2022, mức báo sai 1% Turnitin công bố, tương đương ước tính khoảng 750 bài/năm). **Frequency** ghi `Chưa đủ dữ liệu để đánh giá` vì nguồn [1] chỉ ước tính giả định theo tổng bài nộp năm 2022, không công bố số lần gắn cờ sai thực tế xảy ra theo tuần hoặc tháng trong giai đoạn công cụ bật (tháng 4–8/2023) |

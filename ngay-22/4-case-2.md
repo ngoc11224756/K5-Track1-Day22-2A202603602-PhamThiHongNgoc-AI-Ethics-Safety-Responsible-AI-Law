@@ -1,4 +1,4 @@
-# 4 · Case study 2 — <!-- Điền tên case -->
+# 4 · Case study 2 — Thiên lệch màu da và giới tính trong phần mềm giám sát thi Respondus Monitor
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -6,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | Phần mềm giám sát thi trực tuyến tự động **Respondus Monitor** · được đánh giá thực nghiệm bởi nhóm nghiên cứu Đại học Louisville (Deborah R. Yoder-Himes và cộng sự) |
+| 2. Thời gian, địa điểm / bối cảnh | Công bố ngày 20/09/2022 · Đại học Louisville, Mỹ · phân tích dữ liệu thi trực tuyến của sinh viên đại học ở 4 môn học STEM sử dụng phần mềm giám sát thi qua webcam |
+| 3. AI được dùng để làm gì | Sử dụng thuật toán thị giác máy tính và học máy độc quyền để theo dõi thí sinh qua webcam trong lúc làm bài thi trực tuyến, đo thời gian nhận diện khuôn mặt, tự động gắn cờ (flags) các hành vi bất thường và gán mức độ ưu tiên để giảng viên rà soát nghi vấn gian lận |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | **Vấn đề đã xảy ra** (được đo lường thực nghiệm trên dữ liệu thi thật): phần mềm nhận diện khuôn mặt kém hơn rõ rệt và gắn cờ nghi vấn hành vi bất thường nhiều hơn đáng kể đối với sinh viên có màu da sẫm — đặc biệt là nữ sinh có màu da sẫm nhất — so với sinh viên da sáng màu, khiến nhóm này có nguy cơ bị đưa vào diện kiểm tra đặc biệt cao hơn một cách bất bình đẳng |
+| 5. Số liệu có nguồn | `78%` tỷ lệ thời gian khuôn mặt được nhận diện trung bình ở nhóm sinh viên da sẫm màu, so với `87%` ở nhóm da trung bình và `92%` ở nhóm da sáng màu (trên mẫu 358 sinh viên ở 4 môn STEM tại Đại học Louisville) [1] <br> `6,07` cờ cảnh báo hành vi trung bình mỗi bài thi ở nhóm sinh viên da sẫm màu, so với `1,91` cờ ở nhóm da trung bình và `1,19` cờ ở nhóm da sáng màu [1] <br> `4,79` cờ "mất khuôn mặt khỏi khung hình" (missing from frame) trung bình mỗi bài thi ở nhóm da sẫm màu, so với `1,39` ở nhóm da trung bình và `0,83` ở nhóm da sáng màu [1] <br> `13%` (46/358 sinh viên) bị xếp mức ưu tiên cao cần giảng viên rà soát, `5%` (19/358) mức trung bình và `82%` (293/358) mức thấp; sinh viên da sẫm màu có khả năng bị xếp mức ưu tiên trung bình/cao lớn hơn có ý nghĩa thống kê (p < 0,05) [1] |
+| 6. Nguồn | [1] Racial, skin tone, and sex disparities in automated proctoring software · Deborah R. Yoder-Himes et al., Frontiers in Education (Vol. 7) · 20/09/2022 · https://www.frontiersin.org/articles/10.3389/feduc.2022.881449/full |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận** (theo nghiên cứu thực nghiệm bình duyệt [1]): trên dữ liệu 358 sinh viên ở 4 môn STEM dùng Respondus Monitor tại Đại học Louisville, sinh viên da sẫm màu có tỷ lệ nhận diện khuôn mặt thấp hơn (78% so với 92% ở nhóm da sáng), bị gắn nhiều cờ cảnh báo hơn (trung bình 6,07 so với 1,19 cờ/bài, riêng cờ mất khuôn mặt là 4,79 so với 0,83) và có xác suất rơi vào nhóm ưu tiên rà soát trung bình/cao lớn hơn có ý nghĩa thống kê (p < 0,05), trong đó nữ sinh da sẫm màu chịu mức rủi ro bị gắn cờ cao nhất. <br> **Nhận định của tôi:** Việc biến hạn chế kỹ thuật của thuật toán nhận diện khuôn mặt thành "cờ hành vi đáng ngờ" khiến sinh viên da sẫm màu chịu sự giám sát và nghi ngờ nặng nề hơn một cách bất công; ngoài ra, nếu phần mềm cảnh báo mất khuôn mặt trong lúc làm bài, thí sinh có thể bị gián đoạn tâm lý và ảnh hưởng kết quả thi. Đây là suy luận của tôi từ cơ chế chấm điểm ưu tiên, nguồn không đo trực tiếp tác động tâm lý hay điểm thi. <br> **Chưa có bằng chứng:** Số lượng sinh viên trong nghiên cứu thực tế bị giảng viên kết luận gian lận hoặc bị trừ điểm oan sau khi rà soát video; mức độ ảnh hưởng đến điểm số cuối kỳ của từng nhóm; và cấu trúc tập dữ liệu huấn luyện nội bộ của Respondus Monitor (do phần mềm là sản phẩm thương mại độc quyền, không công khai mã nguồn). |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Phần mềm giám sát thi tự động phân tích hình ảnh webcam trong suốt bài thi trực tuyến, ghi nhận "mất khuôn mặt" và tự động sinh cờ cảnh báo kèm mức ưu tiên rà soát gửi tới giảng viên |
+| 2. Stakeholder bị ảnh hưởng | Sinh viên dự thi — đặc biệt là sinh viên da sẫm màu và nữ sinh da sẫm màu (bắt buộc chịu giám sát, không phải bên chọn mua phần mềm); gia đình sinh viên (người không dùng sản phẩm); giảng viên phụ trách rà soát video thi; nhà trường (Đại học Louisville và các trường triển khai phần mềm) |
+| 3. Failure mode | **Thiên lệch (Bias / fairness)** — có căn cứ trực tiếp từ [1]: phần mềm nhận diện khuôn mặt kém hơn (78% so với 92%) và gắn cờ cảnh báo nhiều gấp hơn 5 lần (6,07 so với 1,19 cờ/bài) ở nhóm sinh viên da sẫm màu, đặc biệt là nữ sinh da sẫm màu. Kèm nguy cơ **Tin AI quá mức (Over reliance)** nếu giảng viên tin vào điểm ưu tiên rà soát mà không biết tồn tại chênh lệch theo màu da |
+| 4. Layer bắt đầu lỗi | Chưa đủ dữ liệu. Giả thuyết: bắt đầu chủ yếu ở **Model** (mô hình thị giác máy tính nhận diện khuôn mặt kém chính xác hơn trên tông da sẫm do dữ liệu huấn luyện hoặc xử lý tương phản chưa cân bằng, dựa trên chênh lệch nhận diện 78% so với 92% trong [1]), kết hợp với **Giao diện (UX) / Safety system** (hệ thống quy đổi lỗi không nhận diện được khuôn mặt thành cờ "hành vi đáng ngờ" và xếp mức ưu tiên cao thay vì cảnh báo lỗi kỹ thuật ánh sáng/camera) |
+| 5. Harm xảy ra là gì? | **Sinh viên da sẫm màu (nhất là nữ sinh da sẫm màu):** **đã xảy ra** tình trạng bị nhận diện khuôn mặt kém hơn và bị gắn cờ cảnh báo nhiều bất cân xứng, phải chịu kiểm tra rà soát cao hơn bạn cùng lớp [1]; đồng thời đối mặt **nguy cơ** bị nghi oan gian lận, áp lực tâm lý khi thi và bị kỷ luật học thuật sai. **Gia đình sinh viên:** có **nguy cơ** chịu căng thẳng tâm lý và tốn công sức khiếu nại nếu con bị cáo buộc gian lận oan (nguy cơ). **Giảng viên:** **đã xảy ra** tình trạng nhận danh sách ưu tiên rà soát lệch theo màu da [1], tốn thời gian kiểm tra các cờ báo sai và có **nguy cơ** đánh giá thiếu công bằng (nguy cơ). **Nhà trường:** có **nguy cơ** bị khiếu nại về phân biệt đối xử và suy giảm uy tín học thuật nếu tiếp tục dùng công cụ mà không kiểm định thiên lệch (nguy cơ) |
+| 6. Harm lens | Dignity loss (tổn hại phẩm giá, bị đối xử bất bình đẳng theo màu da và giới tính) · Opportunity loss (nguy cơ bị nghi oan gian lận, ảnh hưởng kết quả thi) · Privacy loss (nguy cơ video khuôn mặt và không gian riêng tư tại nhà bị xem lại nhiều hơn mức cần thiết) |
+| 7. Severity | **Trung bình đến Cao** — nguồn [1] chứng minh sự chênh lệch hệ thống khiến sinh viên da sẫm màu bị gắn cờ kiểm tra bất bình đẳng trong kỳ thi chính thức (tác động trực tiếp đến công bằng thi cử và phẩm giá), nhưng chưa ghi nhận ca hủy bài thi hay đình chỉ học cụ thể nên chưa xếp mức Nghiêm trọng |
+| 8. Scale | **358 sinh viên (4 môn STEM tại Đại học Louisville)** được phân tích trực tiếp trong nghiên cứu [1], trong đó 46 sinh viên (13%) bị xếp mức ưu tiên cao và 19 sinh viên (5%) mức trung bình; quy mô sinh viên bị ảnh hưởng ở các trường khác ngoài nghiên cứu này thì chưa đủ dữ liệu để đánh giá |
+| 9. Probability | **Cao hơn có ý nghĩa thống kê (p < 0,05) ở nhóm da sẫm màu** — theo [1], sinh viên da sẫm màu chỉ được nhận diện khuôn mặt trung bình 78% thời gian thi (so với 92% ở nhóm da sáng) và có khả năng bị xếp mức ưu tiên rà soát trung bình/cao lớn hơn đáng kể |
+| 10. Frequency | **Trung bình 6,07 cờ cảnh báo mỗi bài thi (riêng cờ mất khuôn mặt là 4,79 cờ/bài) ở nhóm da sẫm màu**, so với 1,91 cờ ở nhóm da trung bình và 1,19 cờ ở nhóm da sáng màu theo số liệu đo trên mỗi kỳ thi trong [1] |
+| 11. Vì sao? | **Severity** dựa trên bằng chứng của [1] về việc gắn cờ bất bình đẳng theo màu da và giới tính trong thi cử chính thức, nhưng nghiên cứu thiếu dữ liệu về hậu quả kỷ luật cuối cùng. **Scale** lấy trực tiếp cỡ mẫu 358 sinh viên và phân bố 46/19/293 mức ưu tiên trong [1], đồng thời nêu rõ chưa đủ dữ liệu cho quy mô toàn bộ người dùng Respondus Monitor ngoài Đại học Louisville. **Probability** và **Frequency** đều dẫn trực tiếp từ số liệu thực nghiệm trong [1] (tỷ lệ nhận diện 78% so với 92%, p < 0,05 cho mức ưu tiên rà soát, và 6,07 so với 1,19 cờ cảnh báo mỗi bài thi) |
